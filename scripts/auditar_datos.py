@@ -3,7 +3,7 @@ import pandas as pd
 
 PROYECTO = Path(__file__).resolve().parent.parent
 BASE = PROYECTO / 'data' / 'raw' / 'CSVs_historico_mensual'
-SALIDA = PROYECTO / 'data' / 'processed' / 'gridmind_auditoria.csv'
+SALIDA = PROYECTO / 'data' / 'processed' / 'reports' / 'gridmind_auditoria.csv'
 IDS = [600, 544, 1293, 542, 14, 12, 9, 4, 1, 25, 10037, 10043]
 
 
@@ -48,6 +48,8 @@ def main():
     resumen.to_csv(SALIDA, index=False, encoding='utf-8-sig')
     print(f'\nInforme guardado: {SALIDA}')
     print('AVISO: este informe no comprueba continuidad temporal ni meses ausentes.')
+    if any(r['archivos_con_error'] or not r['archivos_csv'] for r in resultados):
+        raise SystemExit('Auditoría fallida: archivos ilegibles o indicadores sin CSV.')
 
 
 if __name__ == '__main__':

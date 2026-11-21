@@ -1,0 +1,503 @@
+{
+  "proyecto": "GridMind AI",
+  "entrega": "03 - Machine Learning",
+  "fecha_generacion_utc": "2026-11-21T10:19:05.290837+00:00",
+  "problema": {
+    "tipo": "Regresión supervisada",
+    "objetivo": "Predecir el precio horario del mercado eléctrico español",
+    "unidad": "EUR/MWh",
+    "horizonte": "Siguiente día UTC, 24 horas",
+    "producto": "Consulta de precios previstos para el MVP de GridMind AI"
+  },
+  "datos": {
+    "fuente": "Gold derivado de e·sios y PostgreSQL",
+    "dataset": "data/processed/gold/dataset_gold_ml.csv",
+    "registros": 87768,
+    "variables_predictoras": 18,
+    "observaciones_train": 70248,
+    "observaciones_validation": 8760,
+    "observaciones_test": 8760
+  },
+  "evaluacion": {
+    "criterio_seleccion": "Menor MAE en validación",
+    "metricas": [
+      "MAE",
+      "RMSE",
+      "R2",
+      "MedAE",
+      "Bias",
+      "Diferencia MAE Train/Validation"
+    ],
+    "mejor_modelo": "Ridge",
+    "mejora_mae_validacion_pct": 5.5266,
+    "mejora_mae_test_pct": 1.8575,
+    "baseline_validacion_mae": 25.571578,
+    "ganador_validacion_mae": 24.158329,
+    "baseline_test": {
+      "Modelo": "Baseline combinado",
+      "Conjunto": "test",
+      "MAE": 25.406268,
+      "RMSE": 36.22238,
+      "R2": 0.758329,
+      "MedAE": 18.210625,
+      "Bias": -0.334228
+    },
+    "ganador_test": {
+      "Modelo": "Ridge",
+      "Conjunto": "test",
+      "MAE": 24.934341,
+      "RMSE": 34.145025,
+      "R2": 0.785254,
+      "MedAE": 18.173873,
+      "Bias": 1.818287
+    },
+    "comparacion_validacion": [
+      {
+        "Modelo": "Ridge",
+        "MAE Train": 14.213355,
+        "MAE Val": 24.158329,
+        "Diferencia MAE": 9.944974,
+        "RMSE Train": 23.699267,
+        "RMSE Val": 32.050172,
+        "R2 Train": 0.838825,
+        "R2 Val": 0.60035,
+        "MedAE Val": 18.303245,
+        "Bias Val": 2.521107,
+        "Mejora vs Baseline (%)": 5.52664
+      },
+      {
+        "Modelo": "XGBoost - profundidad 3",
+        "MAE Train": 12.00242,
+        "MAE Val": 24.73835,
+        "Diferencia MAE": 12.735931,
+        "RMSE Train": 19.156649,
+        "RMSE Val": 32.46531,
+        "R2 Train": 0.894691,
+        "R2 Val": 0.58993,
+        "MedAE Val": 19.125603,
+        "Bias Val": 3.222111,
+        "Mejora vs Baseline (%)": 3.258412
+      },
+      {
+        "Modelo": "Baseline combinado",
+        "MAE Train": 14.705405,
+        "MAE Val": 25.571578,
+        "Diferencia MAE": 10.866172,
+        "RMSE Train": 25.182692,
+        "RMSE Val": 34.651331,
+        "R2 Train": 0.818016,
+        "R2 Val": 0.532848,
+        "MedAE Val": 19.2425,
+        "Bias Val": 0.748246,
+        "Mejora vs Baseline (%)": 0.0
+      },
+      {
+        "Modelo": "Random Forest - profundidad 8",
+        "MAE Train": 11.669158,
+        "MAE Val": 25.69147,
+        "Diferencia MAE": 14.022312,
+        "RMSE Train": 18.257379,
+        "RMSE Val": 33.700782,
+        "R2 Train": 0.904346,
+        "R2 Val": 0.558126,
+        "MedAE Val": 19.400002,
+        "Bias Val": 3.556484,
+        "Mejora vs Baseline (%)": -0.46885
+      },
+      {
+        "Modelo": "Random Forest - profundidad 16",
+        "MAE Train": 6.044588,
+        "MAE Val": 25.72466,
+        "Diferencia MAE": 19.680072,
+        "RMSE Train": 9.483484,
+        "RMSE Val": 33.819392,
+        "R2 Train": 0.974191,
+        "R2 Val": 0.55501,
+        "MedAE Val": 19.925713,
+        "Bias Val": 2.534631,
+        "Mejora vs Baseline (%)": -0.598642
+      },
+      {
+        "Modelo": "XGBoost - profundidad 5",
+        "MAE Train": 9.501195,
+        "MAE Val": 25.815213,
+        "Diferencia MAE": 16.314018,
+        "RMSE Train": 14.490714,
+        "RMSE Val": 33.587769,
+        "R2 Train": 0.939743,
+        "R2 Val": 0.561084,
+        "MedAE Val": 20.482626,
+        "Bias Val": 3.340567,
+        "Mejora vs Baseline (%)": -0.952759
+      },
+      {
+        "Modelo": "LightGBM",
+        "MAE Train": 8.47739,
+        "MAE Val": 26.209362,
+        "Diferencia MAE": 17.731972,
+        "RMSE Train": 12.580688,
+        "RMSE Val": 34.078743,
+        "R2 Train": 0.954581,
+        "R2 Val": 0.548159,
+        "MedAE Val": 20.628839,
+        "Bias Val": 3.826562,
+        "Mejora vs Baseline (%)": -2.494112
+      },
+      {
+        "Modelo": "XGBoost - profundidad 7",
+        "MAE Train": 6.65042,
+        "MAE Val": 26.500468,
+        "Diferencia MAE": 19.850049,
+        "RMSE Train": 9.633082,
+        "RMSE Val": 34.41846,
+        "R2 Train": 0.973371,
+        "R2 Val": 0.539105,
+        "MedAE Val": 21.207218,
+        "Bias Val": 3.063038,
+        "Mejora vs Baseline (%)": -3.632512
+      }
+    ]
+  },
+  "analisis_errores": {
+    "por_rango_precio": [
+      {
+        "rango_precio": "Negativo",
+        "observaciones": 765,
+        "MAE_Ridge": 14.407212,
+        "MAE_Baseline": 8.066801,
+        "mejora_pct": -78.598837,
+        "error_maximo_Ridge": 117.861006
+      },
+      {
+        "rango_precio": "0 a 50",
+        "observaciones": 2459,
+        "MAE_Ridge": 29.084949,
+        "MAE_Baseline": 27.024479,
+        "mejora_pct": -7.624459,
+        "error_maximo_Ridge": 155.710327
+      },
+      {
+        "rango_precio": "50 a 100",
+        "observaciones": 2215,
+        "MAE_Ridge": 22.130695,
+        "MAE_Baseline": 26.121567,
+        "mejora_pct": 15.278071,
+        "error_maximo_Ridge": 142.126339
+      },
+      {
+        "rango_precio": "100 a 150",
+        "observaciones": 1371,
+        "MAE_Ridge": 25.633748,
+        "MAE_Baseline": 28.167278,
+        "mejora_pct": 8.994587,
+        "error_maximo_Ridge": 104.076607
+      },
+      {
+        "rango_precio": "150 o mas",
+        "observaciones": 1950,
+        "MAE_Ridge": 26.523108,
+        "MAE_Baseline": 27.414362,
+        "mejora_pct": 3.251047,
+        "error_maximo_Ridge": 155.395159
+      }
+    ],
+    "por_hora": [
+      {
+        "hora_local": 0,
+        "observaciones": 365,
+        "MAE_Ridge": 21.593764135035087,
+        "MAE_Baseline": 21.66449315068493,
+        "Bias_Ridge": -2.2028299106389224
+      },
+      {
+        "hora_local": 1,
+        "observaciones": 365,
+        "MAE_Ridge": 21.042374263699184,
+        "MAE_Baseline": 21.311736301369866,
+        "Bias_Ridge": -1.104317098870579
+      },
+      {
+        "hora_local": 2,
+        "observaciones": 365,
+        "MAE_Ridge": 21.78081279127042,
+        "MAE_Baseline": 22.154140410958902,
+        "Bias_Ridge": -0.3214929631729921
+      },
+      {
+        "hora_local": 3,
+        "observaciones": 365,
+        "MAE_Ridge": 22.039656488854742,
+        "MAE_Baseline": 22.51859246575343,
+        "Bias_Ridge": 0.424148123622729
+      },
+      {
+        "hora_local": 4,
+        "observaciones": 365,
+        "MAE_Ridge": 22.623357190606,
+        "MAE_Baseline": 23.09491780821918,
+        "Bias_Ridge": 0.7365505655965007
+      },
+      {
+        "hora_local": 5,
+        "observaciones": 365,
+        "MAE_Ridge": 21.95415906082644,
+        "MAE_Baseline": 22.619767123287676,
+        "Bias_Ridge": 0.5429939766092384
+      },
+      {
+        "hora_local": 6,
+        "observaciones": 365,
+        "MAE_Ridge": 21.25263570328819,
+        "MAE_Baseline": 22.18329794520548,
+        "Bias_Ridge": -0.6733439157917942
+      },
+      {
+        "hora_local": 7,
+        "observaciones": 365,
+        "MAE_Ridge": 23.371234435378803,
+        "MAE_Baseline": 24.92446575342466,
+        "Bias_Ridge": -2.247412036800557
+      },
+      {
+        "hora_local": 8,
+        "observaciones": 365,
+        "MAE_Ridge": 27.490879338401623,
+        "MAE_Baseline": 29.320212328767123,
+        "Bias_Ridge": -1.7682210006435115
+      },
+      {
+        "hora_local": 9,
+        "observaciones": 365,
+        "MAE_Ridge": 30.094255772919038,
+        "MAE_Baseline": 31.650996575342468,
+        "Bias_Ridge": 1.509155053630489
+      },
+      {
+        "hora_local": 10,
+        "observaciones": 365,
+        "MAE_Ridge": 30.58654393439165,
+        "MAE_Baseline": 31.53340410958904,
+        "Bias_Ridge": 4.997931986528354
+      },
+      {
+        "hora_local": 11,
+        "observaciones": 365,
+        "MAE_Ridge": 28.47157183611777,
+        "MAE_Baseline": 27.85686301369863,
+        "Bias_Ridge": 7.45601600070753
+      },
+      {
+        "hora_local": 12,
+        "observaciones": 365,
+        "MAE_Ridge": 26.46710392597312,
+        "MAE_Baseline": 25.11148630136986,
+        "Bias_Ridge": 8.284320784654996
+      },
+      {
+        "hora_local": 13,
+        "observaciones": 365,
+        "MAE_Ridge": 25.52046038763372,
+        "MAE_Baseline": 23.83579109589041,
+        "Bias_Ridge": 8.573774266847238
+      },
+      {
+        "hora_local": 14,
+        "observaciones": 365,
+        "MAE_Ridge": 25.787264404798176,
+        "MAE_Baseline": 24.3336198630137,
+        "Bias_Ridge": 8.398954766653823
+      },
+      {
+        "hora_local": 15,
+        "observaciones": 365,
+        "MAE_Ridge": 26.12009654488872,
+        "MAE_Baseline": 25.10910616438356,
+        "Bias_Ridge": 8.251438355650969
+      },
+      {
+        "hora_local": 16,
+        "observaciones": 365,
+        "MAE_Ridge": 27.39532071562524,
+        "MAE_Baseline": 26.350431506849315,
+        "Bias_Ridge": 7.549145111104319
+      },
+      {
+        "hora_local": 17,
+        "observaciones": 365,
+        "MAE_Ridge": 27.056518061866385,
+        "MAE_Baseline": 27.30523630136986,
+        "Bias_Ridge": 5.875198785426186
+      },
+      {
+        "hora_local": 18,
+        "observaciones": 365,
+        "MAE_Ridge": 28.482302032767283,
+        "MAE_Baseline": 30.218013698630138,
+        "Bias_Ridge": 2.30570233432667
+      },
+      {
+        "hora_local": 19,
+        "observaciones": 365,
+        "MAE_Ridge": 28.129290938535465,
+        "MAE_Baseline": 30.245647260273977,
+        "Bias_Ridge": -2.0226794837270496
+      },
+      {
+        "hora_local": 20,
+        "observaciones": 365,
+        "MAE_Ridge": 26.053320847262583,
+        "MAE_Baseline": 27.68713698630137,
+        "Bias_Ridge": -4.430710902847415
+      },
+      {
+        "hora_local": 21,
+        "observaciones": 365,
+        "MAE_Ridge": 24.39877451531479,
+        "MAE_Baseline": 26.069304794520548,
+        "Bias_Ridge": -4.202456409745613
+      },
+      {
+        "hora_local": 22,
+        "observaciones": 365,
+        "MAE_Ridge": 20.828742216515664,
+        "MAE_Baseline": 21.977407534246577,
+        "Bias_Ridge": -2.2572288782403804
+      },
+      {
+        "hora_local": 23,
+        "observaciones": 365,
+        "MAE_Ridge": 19.883741609613296,
+        "MAE_Baseline": 20.6743698630137,
+        "Bias_Ridge": -0.0357393252782187
+      }
+    ],
+    "por_mes": [
+      {
+        "mes_local": 1,
+        "observaciones": 744,
+        "MAE_Ridge": 24.436388390436036,
+        "MAE_Baseline": 26.91095766129032,
+        "Bias_Ridge": 9.894065973365215
+      },
+      {
+        "mes_local": 2,
+        "observaciones": 672,
+        "MAE_Ridge": 14.02985237025685,
+        "MAE_Baseline": 11.574456845238094,
+        "Bias_Ridge": 4.201376171054573
+      },
+      {
+        "mes_local": 3,
+        "observaciones": 743,
+        "MAE_Ridge": 29.39019123462737,
+        "MAE_Baseline": 31.504448183041724,
+        "Bias_Ridge": 3.758603684264712
+      },
+      {
+        "mes_local": 4,
+        "observaciones": 720,
+        "MAE_Ridge": 17.181379117347415,
+        "MAE_Baseline": 15.80051388888889,
+        "Bias_Ridge": -4.225497098950647
+      },
+      {
+        "mes_local": 5,
+        "observaciones": 744,
+        "MAE_Ridge": 18.94410725794212,
+        "MAE_Baseline": 17.63094254032258,
+        "Bias_Ridge": 2.9321167872163265
+      },
+      {
+        "mes_local": 6,
+        "observaciones": 720,
+        "MAE_Ridge": 18.399956655108767,
+        "MAE_Baseline": 18.196390625,
+        "Bias_Ridge": -0.1777933775827395
+      },
+      {
+        "mes_local": 7,
+        "observaciones": 744,
+        "MAE_Ridge": 26.135988241506737,
+        "MAE_Baseline": 26.608254368279567,
+        "Bias_Ridge": -1.8186825610074604
+      },
+      {
+        "mes_local": 8,
+        "observaciones": 744,
+        "MAE_Ridge": 21.67054234963059,
+        "MAE_Baseline": 21.132234543010757,
+        "Bias_Ridge": 5.173496570037657
+      },
+      {
+        "mes_local": 9,
+        "observaciones": 720,
+        "MAE_Ridge": 27.81774128709382,
+        "MAE_Baseline": 28.80466145833333,
+        "Bias_Ridge": -2.0460071276938185
+      },
+      {
+        "mes_local": 10,
+        "observaciones": 745,
+        "MAE_Ridge": 42.188743277165045,
+        "MAE_Baseline": 43.91165771812081,
+        "Bias_Ridge": -6.40342063784508
+      },
+      {
+        "mes_local": 11,
+        "observaciones": 720,
+        "MAE_Ridge": 39.64674472979269,
+        "MAE_Baseline": 39.87317534722222,
+        "Bias_Ridge": 13.32159105226674
+      },
+      {
+        "mes_local": 12,
+        "observaciones": 744,
+        "MAE_Ridge": 18.404704688404543,
+        "MAE_Baseline": 21.606147513440863,
+        "Bias_Ridge": -2.559051062631228
+      }
+    ]
+  },
+  "limitaciones": [
+    "El modelo puede fallar ante cambios bruscos de precio.",
+    "Se han detectado dificultades en precios negativos.",
+    "La mejora de MAE frente al baseline en test es modesta.",
+    "Las variables predictoras actuales usan calendario y precios históricos.",
+    "La disponibilidad real de los precios históricos en el instante de emisión debe verificarse.",
+    "La predicción se organiza por días UTC; el MVP deberá considerar el calendario Europe/Madrid."
+  ],
+  "archivos_repositorio": {
+    "documento_principal": {
+      "existe": true,
+      "ruta": "docs\\entregas\\03\\03_machine_learning.md"
+    },
+    "gold": {
+      "existe": true,
+      "ruta": "data\\processed\\gold\\dataset_gold_ml.csv"
+    },
+    "informe_gold": {
+      "existe": true,
+      "ruta": "data\\processed\\gold\\informe_gold_ml.json"
+    },
+    "script_gold": {
+      "existe": true,
+      "ruta": "scripts\\construir_gold.py"
+    },
+    "baseline": {
+      "existe": true,
+      "ruta": "ml-service\\src\\baseline.py"
+    },
+    "entrenamiento": {
+      "existe": true,
+      "ruta": "ml-service\\src\\entrenar_modelos.py"
+    },
+    "analisis_errores": {
+      "existe": true,
+      "ruta": "ml-service\\src\\analizar_errores.py"
+    },
+    "modelo_final": {
+      "existe": true,
+      "ruta": "ml-service\\models\\modelo_final.joblib"
+    }
+  }
+}

@@ -11,6 +11,7 @@ Requiere ESIOS_TOKEN en el entorno. No almacena JSON.
 import argparse
 import csv
 import os
+import math
 import shutil
 import sys
 import time
@@ -25,9 +26,46 @@ from descargar_esios import (
 
 PROYECTO = Path(__file__).resolve().parent.parent
 SCRIPTS = PROYECTO / 'scripts'
-LOG_CSV = PROCESSED / 'actualizaciones.csv'
+LOG_CSV = PROCESSED / 'reports' / 'actualizaciones.csv'
 # Fragmentos junto al indicador, separados de los CSV mensuales.
 PARTES_ANTIGUAS = PROYECTO / 'data' / 'raw' / 'partes_actualizacion'
+
+
+class SinDatos(Exception):
+    """Respuesta válida de la API, pero sin mediciones suficientes para el intervalo."""
+
+
+def pendientes_previos():
+    estados = {}
+    if LOG_CSV.is_file():
+        with LOG_CSV.open(encoding='utf-8-sig', newline='') as f:
+            for fila in csv.DictReader(f):
+                try:
+                    estados[int(fila['indicador_id']), fila['mes']] = fila['estado']
+                except (KeyError, ValueError, TypeError):
+                    continue
+    pendientes = {k for k, estado in estados.items() if estado in {'sin_datos', 'error'}}
+    informe = PROCESSED / 'reports' / 'informe_limpieza.csv'
+    if informe.is_file():
+        with informe.open(encoding='utf-8-sig', newline='') as f:
+            for fila in csv.DictReader(f):
+                if int(fila['filas_silver']) == 0:
+                    pendientes.add((int(fila['indicator_id']), fila['mes_utc']))
+    return pendientes
+
+
+def clave_medicion(fila):
+    fecha = datetime.fromisoformat(str(fila['datetime_utc']).replace('Z', '+00:00'))
+    if fecha.tzinfo is None:
+        raise ValueError('Fecha UTC sin zona horaria')
+    return (fecha.astimezone(timezone.utc), int(fila['geo_id']))
+
+
+def validar_filas(ind, filas):
+    for fila in filas:
+        if int(fila['indicator_id']) != ind or not math.isfinite(float(fila['value'])):
+            raise ValueError('Medición inválida en respuesta')
+        clave_medicion(fila)
 
 
 def retroceder_meses(d, cantidad):
@@ -88,9 +126,12 @@ def pedir_intervalo(ind, desde, hasta, token, pausa, usar_cache):
     # Dos intentos antes de dividir. get_json ya espera y reintenta errores transitorios.
     respuesta = get_json(f'/indicators/{ind}', token, parametros, retries=2)
     valores = respuesta.get('indicator', {}).get('values')
-    if not isinstance(valores, list) or not valores:
-        raise ValueError(f'Sin registros para {desde} a {hasta}; no se sobrescribe el CSV')
+    if not isinstance(valores, list):
+        raise ValueError('Respuesta e·sios inesperada: values no es una lista')
+    if not valores:
+        raise SinDatos(f'Sin registros para {desde} a {hasta}')
     filas = list(filas_valores(ind, respuesta))
+    validar_filas(ind, filas)
     guardar_csv(parte, VAL_FIELDS, filas)
     time.sleep(pausa)
     return parte
@@ -102,7 +143,11 @@ def obtener_fragmentos(ind, desde, hasta, token, pausa, usar_cache, nivel='mes')
         ruta = pedir_intervalo(ind, desde, hasta, token, pausa, usar_cache)
         print(f'    {desde} a {hasta}: OK ({ruta.stat().st_size:,} bytes)', flush=True)
         return [ruta]
+    except SinDatos:
+        raise
     except Exception as exc:
+        if "Autenticación denegada" in str(exc):
+            raise
         if desde == hasta:
             raise RuntimeError(f'Falló el día {desde}: {exc}') from exc
         print(f'    {desde} a {hasta}: {exc}; dividiendo en bloques más pequeños', flush=True)
@@ -139,13 +184,21 @@ def descargar_mes(ind, desde, hasta, ruta, token, pausa, usar_cache):
     for fragmento in fragmentos:
         with fragmento.open(newline='', encoding='utf-8-sig') as entrada:
             for fila in csv.DictReader(entrada):
-                clave = (fila['indicator_id'], fila['datetime_utc'], fila['geo_id'])
+                clave = (fila['indicator_id'], fila['datetime_utc'], fila['geo_id'], fila['value'])
                 if clave in vistos:
                     continue
                 vistos.add(clave)
                 filas.append(fila)
     if not filas:
-        raise ValueError('No se encontraron registros')
+        raise SinDatos('No se encontraron registros')
+    validar_filas(ind, filas)
+    # No sustituir un mes válido por una respuesta que pierde mediciones previas.
+    if csv_valido(ruta):
+        nuevas = {clave_medicion(fila) for fila in filas}
+        with ruta.open(encoding='utf-8-sig', newline='') as f:
+            anteriores = {clave_medicion(fila) for fila in csv.DictReader(f)}
+        if anteriores - nuevas:
+            raise SinDatos(f'Respuesta incompleta: faltan {len(anteriores - nuevas)} claves anteriores')
     filas.sort(key=lambda f: (f['datetime_utc'], f['geo_id']))
     guardar_csv(ruta, VAL_FIELDS, filas)  # Escritura atómica.
     return len(filas)
@@ -170,14 +223,16 @@ def main():
         sys.exit('Falta ESIOS_TOKEN.')
 
     limite_reciente = retroceder_meses(fin, args.refrescar_meses - 1) if args.refrescar_meses else None
-    log, cambios, errores, pendientes = [], 0, 0, 0
+    log, cambios, errores, pendientes, sin_datos = [], 0, 0, 0, 0
+    reintentar = pendientes_previos()
     for ind in args.ids:
         print(f'\nIndicador {ind}', flush=True)
         for mes in mes_iterador(inicio, fin):
             etiqueta = mes.strftime('%Y-%m')
             ruta = CSV_MENSUALES / f'indicador_{ind}' / f'{etiqueta}.csv'
             existe = csv_valido(ruta)
-            refrescar = limite_reciente is not None and mes >= limite_reciente
+            refrescar = ((limite_reciente is not None and mes >= limite_reciente)
+                         or (ind, etiqueta) in reintentar)
             if existe and not refrescar:
                 continue
             accion = 'refrescar' if existe else 'descargar_faltante'
@@ -194,13 +249,19 @@ def main():
                 cambios += 1
                 registrar(log, ind, etiqueta, accion, 'actualizado', filas)
                 print(f'    MES COMPLETADO -> {filas} filas', flush=True)
+            except SinDatos as exc:
+                sin_datos += 1
+                registrar(log, ind, etiqueta, accion, 'sin_datos', error=str(exc))
+                print(f'    PENDIENTE; se conserva el CSV anterior si existe: {exc}', flush=True)
             except Exception as exc:
+                if 'Autenticación denegada' in str(exc):
+                    raise SystemExit(str(exc)) from None
                 errores += 1
                 registrar(log, ind, etiqueta, accion, 'error', error=str(exc))
                 print(f'    ERROR; se conserva el CSV anterior: {exc}', flush=True)
 
     if not args.seco:
-        PROCESSED.mkdir(parents=True, exist_ok=True)
+        LOG_CSV.parent.mkdir(parents=True, exist_ok=True)
         columnas = ['ejecutado_utc', 'indicador_id', 'mes', 'accion', 'estado', 'filas', 'error']
         with LOG_CSV.open('a', newline='', encoding='utf-8-sig' if not LOG_CSV.exists() else 'utf-8') as f:
             writer = csv.DictWriter(f, fieldnames=columnas)
@@ -211,8 +272,10 @@ def main():
             print('\nReconstruyendo los CSV por indicador...')
             import unir_indicadores
             unir_indicadores.main()
-    print(f'\nTerminado: {pendientes} meses pendientes, {cambios} actualizados, {errores} errores.')
+    print(f'\nTerminado: {pendientes} meses pendientes, {cambios} actualizados, {errores} errores, {sin_datos} intervalos sin datos o incompletos.')
     print('Nota: se comprueba la existencia y el formato, no la continuidad interna de los CSV.')
+    if errores:
+        sys.exit(1)
 
 
 if __name__ == '__main__':

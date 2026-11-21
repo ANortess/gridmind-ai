@@ -1,0 +1,13 @@
+﻿indicator_id,name,short_name,composited,step_type,disaggregated,magnitudes,tiempos,geos,values_updated_at
+1,Generación programada PBF Hidráulica UGH,Hidráulica UGH,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+4,Generación programada PBF Nuclear,Nuclear,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+9,Generación programada PBF Ciclo combinado,Ciclo combinado,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+12,Generación programada PBF Eólica terrestre,Eólica terrestre,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+14,Generación programada PBF Solar fotovoltaica,Solar fotovoltaica,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+25,Generación programada PBF Consumo bombeo,Consumo bombeo,False,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+542,Generación prevista Solar fotovoltaica,Solar fotovoltaica,False,step,False,"[{""name"": ""Potencia"", ""id"": 20}]","[{""name"": ""Hora"", ""id"": 223}]",[],
+544,Demanda prevista Peninsular,Demanda prevista,False,linear,False,"[{""name"": ""Potencia"", ""id"": 20}]","[{""name"": ""Diez minutos"", ""id"": 225}]",[],
+600,Precio mercado SPOT Diario,Mercado SPOT,False,linear,True,"[{""name"": ""Precio €/MWh"", ""id"": 23}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+1293,Demanda real Peninsular,Demanda real,False,linear,False,"[{""name"": ""Potencia"", ""id"": 20}]","[{""name"": ""Diez minutos"", ""id"": 225}]",[],
+10037,Generación medida Eólica,Eólica,True,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],
+10043,Generación medida total,Generación medida total,True,step,False,"[{""name"": ""Energía"", ""id"": 13}]","[{""name"": ""Hora"", ""id"": 4}]",[],

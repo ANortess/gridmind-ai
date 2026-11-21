@@ -1,0 +1,5 @@
+modelo,conjunto,observaciones,MAE,RMSE,R2
+baseline_combinado,validation,8760,25.5716,34.6513,0.5328
+baseline_48h,validation,8760,28.2097,39.6893,0.3871
+baseline_168h,validation,8760,30.6895,43.3081,0.2703
+baseline_combinado,test,8760,25.4063,36.2224,0.7583

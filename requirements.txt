@@ -1,0 +1,32 @@
+
+# Data Engineering
+numpy
+pandas
+psycopg[binary]
+python-dotenv
+tzdata
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+joblib
+
+# Visualización y EDA
+matplotlib
+seaborn
+jupyter
+ipykernel
+
+# Explicabilidad
+shap
+
+# MLOps
+mlflow
+
+# API Machine Learning
+fastapi
+uvicorn
+
+# Testing
+pytest
