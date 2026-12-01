@@ -114,13 +114,13 @@ La interfaz se ha desarrollado como prototipo funcional utilizando React y Vite.
 
 ### 3.2. Mockup de la pantalla principal
 
-![Pantalla principal de GridMind AI con resumen del mercado eléctrico](../imagenes/04_mockup_inicio.png)
+![Pantalla principal de GridMind AI con resumen del mercado eléctrico](../../imagenes/04_mockup_inicio.png)
 
 *Figura 1. Diseño del frontal principal de GridMind AI. La vista reúne los elementos de navegación, indicadores clave y evolución histórica del precio SPOT.*
 
 ### 3.3. Visualización de las predicciones
 
-![Pantalla de predicciones de GridMind AI](../imagenes/04_mockup_predicciones.png)
+![Pantalla de predicciones de GridMind AI](../../imagenes/04_mockup_predicciones.png)
 
 *Figura 2. Propuesta de presentación de las estimaciones del modelo diario y del conjunto de modelos semanales.*
 
