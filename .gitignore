@@ -64,3 +64,8 @@ desktop.ini
 
 # Metadatos oficiales de provincias
 !data/processed/reports/metadatos_generacion.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/

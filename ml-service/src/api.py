@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 from pipeline_api import router as pipeline_router
 from dashboard_api import router as dashboard_router
 from geografia_api import router as geografia_router
+from agente_api import router as agente_router
 
 app = FastAPI(
     title="GridMind AI API",
@@ -36,6 +37,7 @@ app = FastAPI(
 )
 
 app.include_router(geografia_router)
+app.include_router(agente_router)
 app.include_router(dashboard_router)
 app.include_router(pipeline_router)
 app.include_router(indicadores_router)

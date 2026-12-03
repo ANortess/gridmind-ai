@@ -1,4 +1,3 @@
-
 numpy
 pandas
 psycopg2-binary
@@ -11,3 +10,6 @@ fastapi
 uvicorn
 pytest
 httpx
+langchain-core==1.7.0
+langchain-google-genai==4.4.2
+langgraph==1.2.17

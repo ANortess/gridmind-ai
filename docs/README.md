@@ -1,35 +1,36 @@
 # Documentación de GridMind AI
 
-Este directorio separa **la documentación técnica del producto** de **las evidencias académicas entregadas durante el TFM**.
+Centro de documentación del Trabajo Fin de Máster **GridMind AI**. Aquí se separan los manuales técnicos, la galería visual y las entregas académicas.
 
-## Manuales técnicos (`guias/`)
+[← Volver a la presentación del proyecto](../README.md) · [Ver todas las capturas](imagenes/README.md)
+
+## Manuales técnicos
 
 | Documento | Contenido |
 |---|---|
-| [Backend](guias/README_BACKEND.md) | FastAPI, routers, PostgreSQL, rutas y responsabilidades |
-| [Frontend](guias/README_FRONTEND.md) | React, páginas, componentes, gráficos y llamadas a la API |
-| [Docker](guias/README_DOCKER.md) | Imágenes, Compose, Nginx, variables y validaciones realizadas |
-| [Datos y modelo](guias/README_DATOS_MODELO.md) | Ingesta, capas de datos, Ridge, seguimiento y limitaciones |
-| [Calidad y operación](guias/README_CALIDAD_OPERACION.md) | Tests, GitHub Actions, automatización, seguridad y siguientes comprobaciones |
-| [Incidencias y decisiones técnicas](guias/README_INCIDENCIAS_DECISIONES.md) | Problemas encontrados, causas, soluciones, decisiones arquitectónicas y lecciones aprendidas |
+| [Backend](guias/README_BACKEND.md) | FastAPI, módulos, rutas, PostgreSQL y contratos de datos |
+| [Frontend](guias/README_FRONTEND.md) | React, navegación, componentes, gráficos e integración con la API |
+| [Docker](guias/README_DOCKER.md) | Contenedores, Compose, Nginx, variables y validaciones |
+| [Datos y modelo](guias/README_DATOS_MODELO.md) | Ingesta e·sios, indicadores, modelo Ridge y evaluación |
+| [Agente de IA](guias/README_AGENTE_IA.md) | Gemini, LangGraph, **12 indicadores**, geografía, herramientas y límites de solo lectura |
+| [Calidad y operación](guias/README_CALIDAD_OPERACION.md) | Tests, GitHub Actions, automatización y seguridad |
+| [Incidencias y decisiones](guias/README_INCIDENCIAS_DECISIONES.md) | Problemas, causas, soluciones y decisiones arquitectónicas |
 
-## Entregas académicas (`entregas/`)
+## Galería visual
 
-Mantener las carpetas actuales **`02/`, `03/` y `04/`**, con los ejercicios y evidencias tal como se entregaron al profesor. Conservar su nomenclatura y fecha para acreditar la evolución del trabajo. Evitar mezclarlas con el código operativo o los manuales técnicos.
+**[Ver la galería completa de GridMind AI](imagenes/README.md)** — capturas incrustadas de Inicio, Análisis, Explorar datos, Geografía, Predicciones y el Agente de IA.
 
-**¿Subirlas a GitHub?** Sí, si son documentos propios, no incluyen datos personales, credenciales, correcciones privadas o ficheros grandes innecesarios. Es razonable subir **una versión seleccionada** (PDF o memoria final de cada entrega) y conservar los materiales de trabajo voluminosos solo en local. No subir bases de datos ni datasets completos por el hecho de estar dentro de una entrega.
+Los mockups `04_mockup_inicio.png` y `04_mockup_predicciones.png` permanecen en `imagenes/` como diseños de la entrega 04, diferenciados de las capturas finales.
 
-Una posible mejora futura, sin romper enlaces, es incluir un breve `README.md` en `entregas/` que resuma cada ejercicio y su relación con el TFM. No es necesario renombrar las carpetas `02`, `03` y `04`.
+## Entregas académicas
 
-## Imágenes (`imagenes/`)
+Las carpetas [`entregas/02/`](entregas/02/), [`entregas/03/`](entregas/03/) y [`entregas/04/`](entregas/04/) conservan los materiales entregados durante el TFM. Antes de publicar sus archivos, revisar que sean versiones propias y definitivas, sin credenciales, información personal ni datasets masivos.
 
-Guardar capturas y figuras reutilizables para la memoria y las guías. Ya existen `04_mockup_inicio.png` y `04_mockup_predicciones.png`; pueden conservarse con esos nombres para mantener la trazabilidad con la entrega 04.
+## Criterios de documentación
 
-## Criterios documentales
+- Distinguir resultados probados de funcionalidades implementadas o pendientes de validación.
+- Identificar fechas, UTC, zonas y unidades; no atribuir unidades físicas no verificadas a la generación.
+- No versionar `.env`, claves de Gemini/e·sios, contraseñas ni datos sensibles.
+- Mantener actualizados los enlaces relativos cuando cambien carpetas o archivos.
 
-- Separar **validado**, **implementado pero pendiente de prueba** y **propuesta de despliegue**.
-- Registrar la fuente e·sios, los indicadores y su unidad solo cuando esté verificada.
-- Mantener la documentación alineada con los nombres y rutas reales del código.
-- No publicar `.env`, claves de e·sios, contraseñas PostgreSQL ni datos masivos.
-
-[Volver al README principal](../README.md)
+[← Volver al README principal](../README.md)
