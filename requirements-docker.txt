@@ -1,0 +1,13 @@
+
+numpy
+pandas
+psycopg2-binary
+python-dotenv
+tzdata
+requests
+scikit-learn
+joblib
+fastapi
+uvicorn
+pytest
+httpx

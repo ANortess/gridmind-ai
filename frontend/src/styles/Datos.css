@@ -1,0 +1,25 @@
+.gm-data-categories { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
+.gm-data-categories button { background: #192b44; border: 1px solid #354c68; border-radius: 30px; padding: 9px 13px; font-size: 12px; color: #b2c5dd; }
+.gm-data-categories button.active { background: #0c8ac6; color: white; border-color: #0c8ac6; }
+.gm-data-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
+.gm-data-list button { background: #172840; min-height: 65px; border: 1px solid #2e4560; color: #d3e2f5; border-radius: 10px; text-align: left; padding: 13px; display: flex; justify-content: space-between; flex-direction: column; gap: 5px; }
+.gm-data-list button.selected { background: #193952; border-color: #2788c0; }
+.gm-data-list button span { font-size: 12px; font-weight: 650; line-height: 1.4; }
+.gm-data-list button small { font-size: 10px; color: #7e9bb8; }
+.gm-data-explain-grid { align-items: stretch; }
+.gm-data-explanation, .gm-data-geo { padding: 25px; }
+.gm-data-explanation h2, .gm-data-geo h2 { font-size: 19px; margin: 15px 0 10px; }
+.gm-data-explanation p, .gm-data-geo p { font-size: 12px; color: #a4bad2; line-height: 1.8; margin-bottom: 10px; }
+.gm-data-how { background: #182f43; padding: 15px; border-radius: 10px; margin-top: 20px; }
+.gm-data-how strong { display: flex; align-items: center; gap: 8px; color: #8bdafa; font-size: 12px; }
+.gm-data-how p { margin: 8px 0 0; }
+.gm-data-selected { margin-top: 15px; }
+.gm-data-selected strong { color: #dceffa; }
+.gm-data-latest { color: #80dbc9; font-size: 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 19px 0 0; }
+.gm-data-chart { border-top: 1px solid #30445e; padding-top: 22px; margin-top: 20px; }
+.gm-data-chart-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.gm-data-chart-head h3 { font-size: 17px; margin-bottom: 6px; }
+.gm-data-chart-head span { font-size: 12px; color: #90a9c5; }
+@media (max-width: 1150px) { .gm-data-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 800px) { .gm-data-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 450px) { .gm-data-list { grid-template-columns: 1fr; } }

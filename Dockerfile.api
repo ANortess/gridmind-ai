@@ -1,0 +1,21 @@
+
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV TZ=Europe/Madrid
+
+WORKDIR /app
+
+COPY requirements-docker.txt .
+RUN pip install --no-cache-dir -r requirements-docker.txt
+
+COPY ml-service/src/ /app/ml-service/src/
+COPY ml-service/models/ /app/ml-service/models/
+COPY scripts/ /app/scripts/
+
+WORKDIR /app/ml-service/src
+
+EXPOSE 8000
+
+CMD ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]

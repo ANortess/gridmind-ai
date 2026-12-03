@@ -1,0 +1,95 @@
+{
+  "proyecto": "GridMind AI",
+  "tipo": "prediccion_semanal",
+  "horizontes": 7,
+  "modelo": "Ridge",
+  "fecha_generacion_utc": "2026-12-01T12:04:29.772831+00:00",
+  "validacion": "Division cronologica con separacion de siete dias entre conjuntos.",
+  "nota": "Metricas calculadas con modelos entrenados solo en train. Los artefactos finales se reentrenan con todo el historico despues de evaluar.",
+  "resultados": [
+    {
+      "horizonte": 1,
+      "train_filas": 70152,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 24.0564,
+      "mae_baseline_val": 28.0997,
+      "mae_test": 25.8978,
+      "mae_baseline_test": 28.85,
+      "rmse_test": 35.7199,
+      "r2_test": 0.7768
+    },
+    {
+      "horizonte": 2,
+      "train_filas": 70128,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 26.2373,
+      "mae_baseline_val": 31.0836,
+      "mae_test": 28.9754,
+      "mae_baseline_test": 30.7108,
+      "rmse_test": 38.5041,
+      "r2_test": 0.7406
+    },
+    {
+      "horizonte": 3,
+      "train_filas": 70104,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 27.471,
+      "mae_baseline_val": 32.4942,
+      "mae_test": 30.9592,
+      "mae_baseline_test": 33.1301,
+      "rmse_test": 41.0636,
+      "r2_test": 0.705
+    },
+    {
+      "horizonte": 4,
+      "train_filas": 70080,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 27.9495,
+      "mae_baseline_val": 33.4269,
+      "mae_test": 31.6768,
+      "mae_baseline_test": 34.5097,
+      "rmse_test": 42.0521,
+      "r2_test": 0.6906
+    },
+    {
+      "horizonte": 5,
+      "train_filas": 70056,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 27.9165,
+      "mae_baseline_val": 32.2551,
+      "mae_test": 31.571,
+      "mae_baseline_test": 34.2507,
+      "rmse_test": 41.9806,
+      "r2_test": 0.6917
+    },
+    {
+      "horizonte": 6,
+      "train_filas": 70032,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 28.4735,
+      "mae_baseline_val": 30.8433,
+      "mae_test": 32.0526,
+      "mae_baseline_test": 32.9028,
+      "rmse_test": 42.4821,
+      "r2_test": 0.6843
+    },
+    {
+      "horizonte": 7,
+      "train_filas": 70008,
+      "validation_filas": 8760,
+      "test_filas": 8760,
+      "mae_val": 29.1277,
+      "mae_baseline_val": 33.5863,
+      "mae_test": 32.8119,
+      "mae_baseline_test": 35.6952,
+      "rmse_test": 43.4931,
+      "r2_test": 0.6691
+    }
+  ]
+}

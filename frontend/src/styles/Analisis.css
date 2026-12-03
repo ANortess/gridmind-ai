@@ -1,0 +1,340 @@
+
+/* ============================================
+   GRIDMIND AI - ANÁLISIS ENERGÉTICO
+   ============================================ */
+
+.gm-analysis-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+/* CABECERA */
+
+.gm-analysis-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.gm-analysis-eyebrow {
+  display: inline-block;
+  color: #63c8f5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.gm-analysis-intro h2 {
+  margin: 0 0 9px;
+  color: #f0f7ff;
+  font-size: clamp(24px, 2.5vw, 31px);
+  letter-spacing: -0.8px;
+}
+
+.gm-analysis-intro p {
+  margin: 0;
+  color: #94a9c5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* PESTAÑAS */
+
+.gm-analysis-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #293c56;
+}
+
+.gm-analysis-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 45px;
+  padding: 11px 20px;
+
+  border: 1px solid #2e435e;
+  border-radius: 11px;
+
+  background: #14243a;
+  color: #a7bdd7;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.gm-analysis-tabs button:hover {
+  background: #1b3450;
+  color: #fff;
+}
+
+.gm-analysis-tabs button.active {
+  background: #1b3d5a;
+  border-color: #3184b8;
+  color: #86dcff;
+}
+
+/* FILTROS */
+
+.gm-analysis-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.gm-analysis-period-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #afc5de;
+  font-size: 13px;
+}
+
+.gm-analysis-period-info svg {
+  color: #62c6f4;
+}
+
+.gm-analysis-toolbar label,
+.gm-analysis-generator label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #9eb4cd;
+  font-size: 12px;
+}
+
+.gm-analysis-toolbar select {
+  min-width: 165px;
+}
+
+.gm-analysis-generator select {
+  min-width: 260px;
+  max-width: 100%;
+}
+
+/* CONTENIDO */
+
+.gm-analysis-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.gm-analysis-heading {
+  margin-bottom: 2px;
+}
+
+.gm-analysis-heading h3 {
+  margin: 0 0 9px;
+  color: #edf5ff;
+  font-size: 21px;
+}
+
+.gm-analysis-heading p {
+  max-width: 680px;
+  margin: 0;
+  color: #92a8c3;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* TARJETAS KPI */
+
+.gm-analysis-metrics {
+  margin: 0;
+}
+
+.gm-analysis-metrics .gm-metric {
+  min-width: 0;
+}
+
+.gm-analysis-metrics .gm-metric strong {
+  font-size: clamp(20px, 2vw, 25px);
+  overflow-wrap: anywhere;
+}
+
+/* SERIES */
+
+.gm-analysis-series {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.gm-analysis-series + .gm-analysis-series {
+  padding-top: 26px;
+  border-top: 1px solid #293c56;
+}
+
+.gm-analysis-metadata {
+  display: flex;
+  align-items: center;
+  gap: 9px 22px;
+  flex-wrap: wrap;
+
+  margin-top: 15px;
+  padding-top: 15px;
+
+  border-top: 1px solid #293c56;
+
+  color: #8ca3be;
+  font-size: 11px;
+}
+
+.gm-analysis-metadata strong {
+  color: #d3e2f5;
+  font-weight: 600;
+}
+
+.gm-analysis-footnote {
+  margin: -4px 0 7px;
+  color: #849ab6;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* EXPLICACIONES */
+
+.gm-analysis-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  padding: 17px 19px;
+
+  background: #14263c;
+  border: 1px solid #2c4965;
+  border-radius: 12px;
+
+  color: #a8c2db;
+}
+
+.gm-analysis-note svg {
+  flex-shrink: 0;
+  color: #70cbf6;
+  margin-top: 2px;
+}
+
+.gm-analysis-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+/* SELECTOR DE GENERACIÓN */
+
+.gm-analysis-generator {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  padding: 20px;
+
+  background: #13243b;
+  border: 1px solid #293f59;
+  border-radius: 13px;
+}
+
+.gm-analysis-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 10px 13px;
+
+  background: #25334b;
+  border: 1px solid #3c506b;
+  border-radius: 9px;
+
+  color: #d5c9ff;
+  font-size: 12px;
+}
+
+/* TABLETS */
+
+@media (max-width: 950px) {
+  .gm-analysis-page {
+    gap: 20px;
+  }
+
+  .gm-analysis-metrics {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MÓVILES */
+
+@media (max-width: 650px) {
+  .gm-analysis-tabs {
+    gap: 7px;
+  }
+
+  .gm-analysis-tabs button {
+    flex: 1;
+    padding: 11px 9px;
+    font-size: 12px;
+  }
+
+  .gm-analysis-toolbar {
+    align-items: stretch;
+  }
+
+  .gm-analysis-toolbar label {
+    width: 100%;
+  }
+
+  .gm-analysis-toolbar select {
+    width: 100%;
+  }
+
+  .gm-analysis-heading h3 {
+    font-size: 19px;
+  }
+
+  .gm-analysis-generator {
+    padding: 15px;
+  }
+
+  .gm-analysis-generator label {
+    width: 100%;
+  }
+
+  .gm-analysis-generator select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .gm-analysis-kind {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .gm-analysis-metadata {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gm-analysis-note {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,150 @@
+.gm-pipeline-bar { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; background: linear-gradient(110deg, #12314a, #151f34); border: 1px solid #32516c; border-radius: 14px; padding: 19px 21px; }
+.gm-pipeline-icon { width: 43px; height: 43px; flex-shrink: 0; border-radius: 12px; background: #214766; color: #83dafa; display: grid; place-items: center; }
+.gm-pipeline-text { display: flex; flex: 1; min-width: 220px; flex-direction: column; gap: 5px; }
+.gm-pipeline-text strong { font-size: 15px; margin-bottom: 4px; }
+.gm-pipeline-text span { color: #b4cbe0; font-size: 12px; }
+.gm-pipeline-text small { font-size: 11px; color: #7fa8c8; }
+.gm-pipeline-bar > .gm-status { flex: 1 0 100%; margin-top: 0; }
+.gm-predict-intro { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.gm-predict-intro > div { background: #14263d; border: 1px solid #293f59; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 11px; }
+.gm-predict-intro svg { color: #83d1f6; flex-shrink: 0; }
+.gm-predict-intro strong { font-size: 13px; }
+.gm-predict-intro span { color: #8ea6c4; font-size: 11px; margin-left: auto; }
+.gm-predict-block { scroll-margin-top: 25px; }
+.gm-predict-control { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; background: #152840; border: 1px solid #2b4560; border-radius: 11px; padding: 14px; }
+.gm-predict-target { display: flex; align-items: center; gap: 10px; }
+.gm-predict-target svg { color: #88dbff; }
+.gm-predict-target small, .gm-predict-target strong { display: block; }
+.gm-predict-target small { color: #8ba5c1; font-size: 11px; margin-bottom: 4px; }
+.gm-predict-target strong { font-size: 13px; }
+.gm-predict-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px 0; }
+.gm-predict-metrics .gm-metric { background: #182b44; padding: 16px; }
+.gm-predict-metrics .gm-metric strong { font-size: 22px; }
+.gm-predict-chart-title { color: #d4e5f7; font-weight: 750; font-size: 13px; margin: 25px 0 15px; }
+.gm-predict-placeholder { min-height: 120px; display: grid; place-items: center; color: #90a9c8; font-size: 12px; line-height: 1.7; text-align: center; padding: 20px; }
+.gm-predict-days { margin: 24px 0 8px; padding: 18px 0 0; border-top: 1px solid #30445c; }
+.gm-predict-days > span { display: block; margin-bottom: 11px; font-size: 12px; color: #97acc7; }
+.gm-predict-days > div { display: flex; flex-wrap: wrap; gap: 7px; }
+.gm-predict-days button { border: 1px solid #344d6a; background: #192d44; color: #b5c8e0; font-size: 12px; padding: 9px 12px; border-radius: 8px; }
+.gm-predict-days button.active { background: #624b98; color: #fff; border-color: #9878d7; }
+@keyframes gm-spin { to { transform: rotate(360deg); } }
+.gm-spin { animation: gm-spin 1.4s linear infinite; }
+@media(max-width: 1100px) { .gm-predict-intro { grid-template-columns: 1fr; } .gm-predict-intro span { margin-left: 0; } }
+@media(max-width: 650px) { .gm-pipeline-bar { padding: 17px; } .gm-pipeline-bar > .gm-button { width: 100%; } .gm-predict-metrics { gap: 7px; } .gm-predict-metrics .gm-metric { padding: 12px; } .gm-predict-metrics .gm-metric strong { font-size: 17px; } }
+/* ============================================
+   PESTAÑAS DE PREDICCIONES
+   MISMO DISEÑO QUE ANÁLISIS ENERGÉTICO
+   ============================================ */
+
+.gm-prediction-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #293c56;
+  margin: 0;
+}
+
+.gm-prediction-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 45px;
+  padding: 11px 20px;
+
+  border: 1px solid #2e435e;
+  border-radius: 11px;
+
+  background: #14243a;
+  color: #a7bdd7;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.gm-prediction-tabs button svg {
+  flex-shrink: 0;
+}
+
+.gm-prediction-tabs button:hover {
+  background: #1b3450;
+  color: #fff;
+}
+
+.gm-prediction-tabs button.active {
+  background: #1b3d5a;
+  border-color: #3184b8;
+  color: #86dcff;
+}
+
+@media (max-width: 650px) {
+  .gm-prediction-tabs {
+    gap: 7px;
+  }
+
+  .gm-prediction-tabs button {
+    flex: 1;
+    padding: 11px 9px;
+    font-size: 12px;
+  }
+}
+/* ============================================
+   CABECERA INTERIOR DE PREDICCIONES
+   MISMO DISEÑO QUE ANÁLISIS Y GEOGRAFÍA
+   ============================================ */
+
+.gm-prediction-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  min-width: 0;
+}
+
+.gm-prediction-eyebrow {
+  display: inline-block;
+  color: #63c8f5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.gm-prediction-intro h2 {
+  margin: 0 0 9px;
+  color: #f0f7ff;
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 0;
+  font-size: 28px;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.gm-prediction-intro p {
+  margin: 0;
+  color: #94a9c5;
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+/* Espaciado de las pestañas principales */
+
+.gm-prediction-tabs {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  .gm-prediction-intro h2 {
+    font-size: 25px;
+  }
+}

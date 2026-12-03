@@ -1,39 +1,66 @@
+
 # Credenciales
 .env
 .env.*
+!.env.example
+*.env
 !.env.example
 
 # Entornos y Python
 .venv/
 .venv-*/
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
 
 # Datos voluminosos
 data/raw/
 data/processed/silver/
+data/processed/archive/
 data/processed/gold/*.csv
 data/unified/
-data/processed/archive/
-data/processed/reports/
 
-# Modelos entrenados
+# Informes: conservar solo metadatos necesarios
+data/processed/reports/*
+!data/processed/reports/metadatos_generacion.json
+
+# Modelos binarios grandes
 ml-service/models/*.joblib
+ml-service/models/**/*.joblib
 
-# Archivos temporales
-*.log
+# Predicciones y resultados temporales
+ml-service/predictions/diario/
+ml-service/predictions/semanal/
+ml-service/predictions/registro/
+ml-service/reports/*.log
 
-# Configuración local y credenciales
-*.env
-.env.local
-.env.production
-
-# Archivos de bases de datos y copias
+# Bases de datos y copias
 *.sql.gz
 *.dump
 *.backup
 
-# Archivos del sistema
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Sistema operativo
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Modelo Ridge definitivo para reproducir la inferencia
+!ml-service/models/modelo_final.joblib
+
+# Metadatos oficiales de provincias
+!data/processed/reports/metadatos_generacion.json

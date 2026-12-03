@@ -1,0 +1,16 @@
+.gm-sidebar { flex: 0 0 253px; background: #0d182a; border-right: 1px solid #243952; padding: 29px 17px 22px; display: flex; flex-direction: column; gap: 35px; position: sticky; top: 0; height: 100vh; z-index: 3; }
+.gm-brand { display: flex; align-items: center; gap: 11px; }
+.gm-brand-icon { background: linear-gradient(140deg, #0786c1, #6253c1); width: 43px; height: 43px; border-radius: 13px; display: grid; place-items: center; }
+.gm-brand strong { font-size: 19px; letter-spacing: -.7px; display: block; }
+.gm-brand em { color: #82d8ff; font-style: normal; }
+.gm-brand small { font-size: 10px; color: #8099b7; }
+.gm-nav-label { margin-left: 12px; color: #7289a8; font-size: 10px; font-weight: 800; letter-spacing: 2px; }
+.gm-nav { display: grid; gap: 7px; margin-top: -19px; }
+.gm-nav-item { display: flex; align-items: center; gap: 12px; padding: 13px; border-radius: 10px; background: transparent; color: #9aafca; border: 0; font-size: 13px; text-align: left; min-height: 48px; }
+.gm-nav-item:hover { background: #1a2a41; }
+.gm-nav-item.active { background: #1d3a58; color: #84d8ff; font-weight: 700; }
+.gm-sidebar-foot { margin-top: auto; padding: 17px 11px 4px; border-top: 1px solid #283b54; font-size: 12px; color: #bed0e6; }
+.gm-sidebar-foot small { display: block; margin-top: 9px; font-size: 10px; color: #7b92b0; }
+.gm-local-dot { width: 8px; height: 8px; background: #40d7a1; display: inline-block; border-radius: 50%; margin-right: 7px; }
+@media(max-width: 950px) and (min-width: 651px) { .gm-sidebar { flex-basis: 76px; padding: 22px 9px; align-items: center; } .gm-brand > div, .gm-nav-label, .gm-nav-item span, .gm-sidebar-foot { display: none; } .gm-nav { margin-top: 0; } .gm-nav-item { justify-content: center; } }
+@media(max-width: 650px) { .gm-sidebar { position: static; height: auto; width: 100%; padding: 12px 15px; flex-direction: row; align-items: center; gap: 15px; } .gm-brand-icon { width: 35px; height: 35px; } .gm-brand strong { font-size: 15px; } .gm-brand small, .gm-nav-label, .gm-sidebar-foot, .gm-nav-item span { display: none; } .gm-nav { display: flex; margin: 0 0 0 auto; gap: 3px; } .gm-nav-item { padding: 10px; min-height: 38px; } }

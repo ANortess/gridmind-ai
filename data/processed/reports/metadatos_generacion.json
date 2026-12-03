@@ -1,0 +1,392 @@
+{
+  "10037": {
+    "nombre": "Generación medida Eólica",
+    "magnitud": [
+      {
+        "name": "Energía",
+        "id": 13
+      }
+    ],
+    "zonas": [
+      {
+        "geo_id": 22,
+        "geo_name": "Almería"
+      },
+      {
+        "geo_id": 23,
+        "geo_name": "Cádiz"
+      },
+      {
+        "geo_id": 25,
+        "geo_name": "Granada"
+      },
+      {
+        "geo_id": 26,
+        "geo_name": "Huelva"
+      },
+      {
+        "geo_id": 27,
+        "geo_name": "Sevilla"
+      },
+      {
+        "geo_id": 28,
+        "geo_name": "Huesca"
+      },
+      {
+        "geo_id": 29,
+        "geo_name": "Burgos"
+      },
+      {
+        "geo_id": 30,
+        "geo_name": "León"
+      },
+      {
+        "geo_id": 32,
+        "geo_name": "Navarra"
+      },
+      {
+        "geo_id": 33,
+        "geo_name": "Alicante"
+      },
+      {
+        "geo_id": 34,
+        "geo_name": "Castellón"
+      },
+      {
+        "geo_id": 35,
+        "geo_name": "Valencia"
+      },
+      {
+        "geo_id": 37,
+        "geo_name": "Cáceres"
+      },
+      {
+        "geo_id": 38,
+        "geo_name": "Teruel"
+      },
+      {
+        "geo_id": 39,
+        "geo_name": "Zaragoza"
+      },
+      {
+        "geo_id": 40,
+        "geo_name": "Cantabria"
+      },
+      {
+        "geo_id": 41,
+        "geo_name": "Lleida"
+      },
+      {
+        "geo_id": 42,
+        "geo_name": "Tarragona"
+      },
+      {
+        "geo_id": 43,
+        "geo_name": "Lugo"
+      },
+      {
+        "geo_id": 44,
+        "geo_name": "Ourense"
+      },
+      {
+        "geo_id": 45,
+        "geo_name": "Pontevedra"
+      },
+      {
+        "geo_id": 48,
+        "geo_name": "Salamanca"
+      },
+      {
+        "geo_id": 50,
+        "geo_name": "A Coruña"
+      },
+      {
+        "geo_id": 51,
+        "geo_name": "Guipúzcoa"
+      },
+      {
+        "geo_id": 54,
+        "geo_name": "Segovia"
+      },
+      {
+        "geo_id": 55,
+        "geo_name": "Jaén"
+      },
+      {
+        "geo_id": 56,
+        "geo_name": "Málaga"
+      },
+      {
+        "geo_id": 57,
+        "geo_name": "Albacete"
+      },
+      {
+        "geo_id": 58,
+        "geo_name": "Ciudad Real"
+      },
+      {
+        "geo_id": 59,
+        "geo_name": "Cuenca"
+      },
+      {
+        "geo_id": 60,
+        "geo_name": "Guadalajara"
+      },
+      {
+        "geo_id": 61,
+        "geo_name": "Toledo"
+      },
+      {
+        "geo_id": 62,
+        "geo_name": "Ávila"
+      },
+      {
+        "geo_id": 63,
+        "geo_name": "Palencia"
+      },
+      {
+        "geo_id": 64,
+        "geo_name": "Soria"
+      },
+      {
+        "geo_id": 65,
+        "geo_name": "Valladolid"
+      },
+      {
+        "geo_id": 66,
+        "geo_name": "Zamora"
+      },
+      {
+        "geo_id": 67,
+        "geo_name": "Barcelona"
+      },
+      {
+        "geo_id": 68,
+        "geo_name": "La Rioja"
+      },
+      {
+        "geo_id": 69,
+        "geo_name": "Álava"
+      },
+      {
+        "geo_id": 70,
+        "geo_name": "Vizcaya"
+      },
+      {
+        "geo_id": 71,
+        "geo_name": "Asturias"
+      },
+      {
+        "geo_id": 72,
+        "geo_name": "Murcia"
+      },
+      {
+        "geo_id": 8741,
+        "geo_name": "Península"
+      }
+    ]
+  },
+  "10043": {
+    "nombre": "Generación medida total",
+    "magnitud": [
+      {
+        "name": "Energía",
+        "id": 13
+      }
+    ],
+    "zonas": [
+      {
+        "geo_id": 22,
+        "geo_name": "Almería"
+      },
+      {
+        "geo_id": 23,
+        "geo_name": "Cádiz"
+      },
+      {
+        "geo_id": 24,
+        "geo_name": "Córdoba"
+      },
+      {
+        "geo_id": 25,
+        "geo_name": "Granada"
+      },
+      {
+        "geo_id": 26,
+        "geo_name": "Huelva"
+      },
+      {
+        "geo_id": 27,
+        "geo_name": "Sevilla"
+      },
+      {
+        "geo_id": 28,
+        "geo_name": "Huesca"
+      },
+      {
+        "geo_id": 29,
+        "geo_name": "Burgos"
+      },
+      {
+        "geo_id": 30,
+        "geo_name": "León"
+      },
+      {
+        "geo_id": 31,
+        "geo_name": "Madrid"
+      },
+      {
+        "geo_id": 32,
+        "geo_name": "Navarra"
+      },
+      {
+        "geo_id": 33,
+        "geo_name": "Alicante"
+      },
+      {
+        "geo_id": 34,
+        "geo_name": "Castellón"
+      },
+      {
+        "geo_id": 35,
+        "geo_name": "Valencia"
+      },
+      {
+        "geo_id": 36,
+        "geo_name": "Badajoz"
+      },
+      {
+        "geo_id": 37,
+        "geo_name": "Cáceres"
+      },
+      {
+        "geo_id": 38,
+        "geo_name": "Teruel"
+      },
+      {
+        "geo_id": 39,
+        "geo_name": "Zaragoza"
+      },
+      {
+        "geo_id": 40,
+        "geo_name": "Cantabria"
+      },
+      {
+        "geo_id": 41,
+        "geo_name": "Lleida"
+      },
+      {
+        "geo_id": 42,
+        "geo_name": "Tarragona"
+      },
+      {
+        "geo_id": 43,
+        "geo_name": "Lugo"
+      },
+      {
+        "geo_id": 44,
+        "geo_name": "Ourense"
+      },
+      {
+        "geo_id": 45,
+        "geo_name": "Pontevedra"
+      },
+      {
+        "geo_id": 48,
+        "geo_name": "Salamanca"
+      },
+      {
+        "geo_id": 50,
+        "geo_name": "A Coruña"
+      },
+      {
+        "geo_id": 51,
+        "geo_name": "Guipúzcoa"
+      },
+      {
+        "geo_id": 52,
+        "geo_name": "Girona"
+      },
+      {
+        "geo_id": 54,
+        "geo_name": "Segovia"
+      },
+      {
+        "geo_id": 55,
+        "geo_name": "Jaén"
+      },
+      {
+        "geo_id": 56,
+        "geo_name": "Málaga"
+      },
+      {
+        "geo_id": 57,
+        "geo_name": "Albacete"
+      },
+      {
+        "geo_id": 58,
+        "geo_name": "Ciudad Real"
+      },
+      {
+        "geo_id": 59,
+        "geo_name": "Cuenca"
+      },
+      {
+        "geo_id": 60,
+        "geo_name": "Guadalajara"
+      },
+      {
+        "geo_id": 61,
+        "geo_name": "Toledo"
+      },
+      {
+        "geo_id": 62,
+        "geo_name": "Ávila"
+      },
+      {
+        "geo_id": 63,
+        "geo_name": "Palencia"
+      },
+      {
+        "geo_id": 64,
+        "geo_name": "Soria"
+      },
+      {
+        "geo_id": 65,
+        "geo_name": "Valladolid"
+      },
+      {
+        "geo_id": 66,
+        "geo_name": "Zamora"
+      },
+      {
+        "geo_id": 67,
+        "geo_name": "Barcelona"
+      },
+      {
+        "geo_id": 68,
+        "geo_name": "La Rioja"
+      },
+      {
+        "geo_id": 69,
+        "geo_name": "Álava"
+      },
+      {
+        "geo_id": 70,
+        "geo_name": "Vizcaya"
+      },
+      {
+        "geo_id": 71,
+        "geo_name": "Asturias"
+      },
+      {
+        "geo_id": 72,
+        "geo_name": "Murcia"
+      },
+      {
+        "geo_id": 8741,
+        "geo_name": "Península"
+      }
+    ]
+  }
+}

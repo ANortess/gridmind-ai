@@ -4,6 +4,7 @@ numpy
 pandas
 psycopg[binary]
 python-dotenv
+requests
 tzdata
 
 # Machine Learning
@@ -12,19 +13,17 @@ xgboost
 lightgbm
 joblib
 
-# Visualización y EDA
+# Visualizacion y experimentacion
 matplotlib
 seaborn
 jupyter
 ipykernel
-
-# Explicabilidad
 shap
 
-# MLOps
+# Registro de experimentos
 mlflow
 
-# API Machine Learning
+# API
 fastapi
 uvicorn
 
