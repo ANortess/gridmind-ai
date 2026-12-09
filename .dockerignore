@@ -17,7 +17,6 @@ data/unified
 ml-service/predictions
 ml-service/notebooks
 ml-service/reports
-ml-service/models/semanal
 *.log
 *.dump
 *.backup
