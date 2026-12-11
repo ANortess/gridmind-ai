@@ -17,6 +17,7 @@ La plataforma incorpora un pipeline de tratamiento de datos, seguimiento de pred
 - **Explorar datos:** consultar los 12 indicadores energéticos seleccionados, sus series históricas y sus ámbitos geográficos desde PostgreSQL.
 - **Geografía energética:** comparar precios de distintos países y generación medida de diferentes territorios.
 - **Predicciones:** generar o recuperar pronósticos diarios de 24 horas, consultar previsiones semanales de siete días, comparar predicciones con precios realizados y consultar evaluaciones históricas.
+- **Evaluación de ahorro potencial:** comparar las horas más económicas recomendadas por Ridge con un horario fijo, medir aciertos y analizar los resultados obtenidos con precios SPOT reales.
 - **GridMind Assistant:** consultar mediante lenguaje natural información energética disponible en las fuentes del proyecto, incluyendo históricos, indicadores, zonas geográficas, comparaciones y predicciones ya almacenadas.
 
 El asistente utiliza Gemini y LangGraph para interpretar preguntas y seleccionar herramientas de consulta controladas. Trabaja en modo de solo lectura: no genera nuevas predicciones, no modifica PostgreSQL y no ejecuta el pipeline.
@@ -139,7 +140,7 @@ Cada directorio dispone de una responsabilidad diferenciada:
 | `docs/` | Documentación técnica, entregas y evidencias visuales. |
 | `frontend/` | Aplicación web desarrollada con React y Vite. |
 | `ml-service/` | Modelos, predicciones, API, agente y pruebas. |
-| `scripts/` | Ingesta, transformación, auditoría y automatización. |
+| `scripts/` | Ingesta, transformación, auditoría, automatización y evaluación del ahorro potencial. |
 | `.github/` | Automatización de validaciones mediante GitHub Actions. |
 
 ## 4. Inicio rápido: Docker
