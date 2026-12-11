@@ -1,0 +1,854 @@
+{
+  "proyecto": "GridMind AI",
+  "modelo": "Ridge multihorizonte (7 modelos)",
+  "estado": "experimental",
+  "fecha_emision_simulada_utc": "2026-12-09T00:00:00+00:00",
+  "primer_dia_utc": "2026-12-10",
+  "ultimo_dia_utc": "2026-12-16",
+  "horizonte_dias": 7,
+  "total_predicciones": 168,
+  "unidad": "EUR/MWh",
+  "advertencia": "Prediccion experimental. La precision varia por horizonte y la disponibilidad real de publicacion no esta completamente verificada.",
+  "predicciones": [
+    {
+      "fecha_hora_utc": "2026-12-10T00:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 205.9767
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T01:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 199.5207
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T02:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 197.1274
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T03:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 195.7715
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T04:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 197.3567
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T05:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 208.7549
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T06:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 224.7702
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T07:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 232.7488
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T08:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 208.8352
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T09:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 194.7972
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T10:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 181.3321
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T11:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 178.8392
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T12:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 181.3694
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T13:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 181.6945
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T14:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 187.9942
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T15:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 206.565
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T16:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 230.4261
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T17:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 250.6805
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T18:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 253.8073
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T19:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 259.4182
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T20:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 249.1936
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T21:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 232.9722
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T22:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 219.6435
+    },
+    {
+      "fecha_hora_utc": "2026-12-10T23:00:00+00:00",
+      "dia_horizonte": 1,
+      "precio_estimado_eur_mwh": 218.7423
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T00:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 199.8869
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T01:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 194.2203
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T02:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 192.0404
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T03:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 190.677
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T04:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 191.918
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T05:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 202.1982
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T06:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 216.7534
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T07:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 223.1304
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T08:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 201.7981
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T09:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 186.8289
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T10:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 174.2065
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T11:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 171.7204
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T12:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 174.5454
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T13:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 174.9274
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T14:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 181.532
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T15:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 199.2246
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T16:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 222.7756
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T17:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 241.9144
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T18:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 243.7478
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T19:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 248.9438
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T20:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 240.7074
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T21:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 227.9548
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T22:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 215.2014
+    },
+    {
+      "fecha_hora_utc": "2026-12-11T23:00:00+00:00",
+      "dia_horizonte": 2,
+      "precio_estimado_eur_mwh": 207.597
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T00:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 188.9277
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T01:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 183.919
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T02:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 181.9209
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T03:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 180.5835
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T04:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 181.5638
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T05:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 191.4113
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T06:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 205.5625
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T07:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 210.8773
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T08:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 191.9701
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T09:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 175.9248
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T10:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 163.4797
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T11:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 161.0779
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T12:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 164.1681
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T13:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 164.6366
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T14:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 171.8297
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T15:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 189.661
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T16:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 212.6762
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T17:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 231.1858
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T18:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 231.5655
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T19:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 236.4896
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T20:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 229.4573
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T21:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 219.0875
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T22:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 206.1337
+    },
+    {
+      "fecha_hora_utc": "2026-12-12T23:00:00+00:00",
+      "dia_horizonte": 3,
+      "precio_estimado_eur_mwh": 199.1721
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T00:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 179.4568
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T01:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 175.0594
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T02:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 173.399
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T03:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 172.3863
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T04:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 173.4674
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T05:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 184.1609
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T06:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 199.7417
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T07:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 205.3535
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T08:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 187.3048
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T09:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 169.8862
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T10:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 155.8148
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T11:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 153.3677
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T12:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 156.4938
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T13:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 157.1346
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T14:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 165.7578
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T15:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 185.7871
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T16:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 208.0649
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T17:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 227.0311
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T18:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 226.5274
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T19:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 231.9495
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T20:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 224.3349
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T21:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 213.6231
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T22:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 199.2994
+    },
+    {
+      "fecha_hora_utc": "2026-12-13T23:00:00+00:00",
+      "dia_horizonte": 4,
+      "precio_estimado_eur_mwh": 216.4154
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T00:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 191.8619
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T01:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 187.7967
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T02:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 186.2633
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T03:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 185.3246
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T04:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 186.3869
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T05:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 197.4833
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T06:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 213.8038
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T07:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 219.1721
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T08:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 202.0661
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T09:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 183.1688
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T10:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 168.4119
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T11:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 165.944
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T12:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 169.2898
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T13:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 169.9524
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T14:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 179.2554
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T15:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 200.2692
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T16:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 222.6079
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T17:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 241.8781
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T18:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 240.1743
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T19:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 245.5678
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T20:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 238.0218
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T21:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 227.9253
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T22:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 212.4771
+    },
+    {
+      "fecha_hora_utc": "2026-12-14T23:00:00+00:00",
+      "dia_horizonte": 5,
+      "precio_estimado_eur_mwh": 213.931
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T00:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 193.6345
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T01:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 188.7795
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T02:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 186.8072
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T03:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 185.4825
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T04:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 186.4367
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T05:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 196.4612
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T06:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 210.9358
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T07:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 215.92
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T08:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 197.0579
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T09:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 179.1336
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T10:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 165.9941
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T11:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 163.3949
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T12:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 166.9187
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T13:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 167.5084
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T14:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 175.8019
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T15:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 194.6219
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T16:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 218.9371
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T17:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 237.8406
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T18:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 237.2735
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T19:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 242.1624
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T20:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 235.327
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T21:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 225.8232
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T22:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 211.8926
+    },
+    {
+      "fecha_hora_utc": "2026-12-15T23:00:00+00:00",
+      "dia_horizonte": 6,
+      "precio_estimado_eur_mwh": 211.1799
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T00:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 191.9769
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T01:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 186.8517
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T02:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 184.9391
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T03:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 183.8755
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T04:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 185.1705
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T05:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 195.6923
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T06:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 210.6726
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T07:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 217.0066
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T08:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 195.2239
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T09:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 177.9483
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T10:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 163.544
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T11:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 160.6249
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T12:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 163.9036
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T13:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 164.7291
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T14:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 173.9643
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T15:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 194.0751
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T16:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 219.0762
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T17:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 238.6586
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T18:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 240.0493
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T19:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 245.8835
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T20:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 237.5925
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T21:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 225.4843
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T22:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 211.7979
+    },
+    {
+      "fecha_hora_utc": "2026-12-16T23:00:00+00:00",
+      "dia_horizonte": 7,
+      "precio_estimado_eur_mwh": 212.8976
+    }
+  ]
+}

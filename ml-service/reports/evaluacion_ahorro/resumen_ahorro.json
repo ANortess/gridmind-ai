@@ -1,0 +1,36 @@
+{
+  "metodo": "Predicciones diarias JSON registradas antes del dia objetivo; no backtesting reconstructivo",
+  "advertencia": "La fecha de registro no certifica por si sola la publicacion de las entradas ni que el modelo no se entrenara con datos futuros. Auditar version del modelo antes de interpretar el resultado como evaluacion prospectiva estricta.",
+  "limitacion": "Coste solo de energia SPOT; no representa la factura electrica. Las horas se definen en UTC.",
+  "kwh_por_dia": 3,
+  "hora_fija_utc": 3,
+  "total": {
+    "dias": 2,
+    "acierto_hora_minima_pct": 0.0,
+    "acierto_top3_pct": 50.0,
+    "ahorro_total_eur": 0.035685,
+    "ahorro_medio_diario_eur": 0.017842,
+    "ahorro_pct_sobre_horario_fijo": 3.06
+  },
+  "dias_con_precios_negativos": {
+    "dias": 0
+  },
+  "dias_sin_precios_negativos": {
+    "dias": 2,
+    "acierto_hora_minima_pct": 0.0,
+    "acierto_top3_pct": 50.0,
+    "ahorro_total_eur": 0.035685,
+    "ahorro_medio_diario_eur": 0.017842,
+    "ahorro_pct_sobre_horario_fijo": 3.06
+  },
+  "predicciones_excluidas": [
+    {
+      "archivo": "prediccion_2026-12-04.json",
+      "motivo": "KeyError: 'fecha_registro_utc'"
+    },
+    {
+      "archivo": "prediccion_2026-12-12.json",
+      "motivo": "dia objetivo aun no terminado"
+    }
+  ]
+}

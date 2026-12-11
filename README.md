@@ -244,6 +244,31 @@ El pipeline (`scripts/pipeline.py`) encadena las fases de datos y la generación
 
 Existe una configuración opcional para programarlo diariamente a las 02:00 mediante Windows (`scripts/ejecutar_diario.cmd`, `scripts/programar_pipeline.ps1`), no activada por defecto. No implica reentrenar Ridge cada noche.
 
+### Evaluación del ahorro potencial
+
+GridMind AI incorpora una evaluación experimental de la utilidad práctica de sus predicciones, más allá de las métricas tradicionales de error.
+
+El evaluador (`scripts/evaluar_ahorro.py`) compara la hora de consumo recomendada por Ridge con una estrategia sencilla de horario fijo, utilizando los precios SPOT reales registrados posteriormente.
+
+Esta evaluación permite analizar:
+
+- **Acierto de la hora más barata:** frecuencia con la que Ridge identifica correctamente la hora de menor precio.
+- **Acierto entre las tres horas más baratas:** capacidad de seleccionar una hora económicamente favorable.
+- **Ahorro potencial:** diferencia de coste frente a consumir siempre a una hora fija.
+- **Precios negativos:** resultados separados para los días con y sin precios SPOT negativos.
+
+Para facilitar el seguimiento, las predicciones se conservan en `ml-service/predictions/historico_evaluacion/`, separando el archivo histórico de la carpeta operativa sujeta a limpieza.
+
+La evaluación utiliza un escenario configurable de consumo flexible, expresado en kWh, y calcula únicamente el componente mayorista de energía, sin representar el ahorro final de una factura eléctrica.
+
+**Estado actual:** el evaluador está implementado y genera informes en `ml-service/reports/evaluacion_ahorro/`. Los primeros resultados corresponden a una muestra de dos días, insuficiente para obtener conclusiones generales. Está previsto ampliar la evaluación con nuevas semanas de predicciones y verificar la trazabilidad temporal de los modelos.
+
+Para ejecutarlo desde la raíz del proyecto:
+
+```powershell
+python scripts/evaluar_ahorro.py
+```
+
 ## 7. Validación y reproducibilidad
 
 ### Pruebas Python
