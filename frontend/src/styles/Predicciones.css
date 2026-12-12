@@ -148,3 +148,110 @@
     font-size: 25px;
   }
 }
+
+/* ============================================
+   GRIDMIND AI - HORAS MAS ECONOMICAS
+   ============================================ */
+
+.gm-cheap-section {
+  margin-top: 26px;
+  padding: 22px;
+  background: linear-gradient(120deg, #10293f, #121e33);
+  border: 1px solid #2d5264;
+  border-radius: 15px;
+}
+
+.gm-cheap-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.gm-cheap-heading svg {
+  color: #62d4cd;
+  flex-shrink: 0;
+}
+
+.gm-cheap-heading h3 {
+  margin: 0 0 6px;
+  color: #f0f7ff;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.gm-cheap-heading p {
+  margin: 0;
+  color: #a1b7ce;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gm-cheap-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gm-cheap-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 19px 12px;
+  background: #182b44;
+  border: 1px solid #35506a;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.gm-cheap-best {
+  background: #153c45;
+  border-color: #42b8a9;
+}
+
+.gm-cheap-card span {
+  color: #8eabc5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gm-cheap-best span {
+  color: #62d4cd;
+}
+
+.gm-cheap-card strong {
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.gm-cheap-card small {
+  color: #62d4cd;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.gm-cheap-card em {
+  color: #92a9c2;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+@media (max-width: 650px) {
+  .gm-cheap-section {
+    padding: 16px;
+  }
+
+  .gm-cheap-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .gm-cheap-card {
+    padding: 16px;
+  }
+}

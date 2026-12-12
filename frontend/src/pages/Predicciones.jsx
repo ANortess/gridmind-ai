@@ -137,6 +137,18 @@ function PrevisionManana() {
 
   const extremos = extremosPrediccion(datos);
 
+  const horasEconomicas =
+  datos.length === 24 && !antigua
+    ? [...datos]
+        .sort(
+          (a, b) =>
+            a.valor - b.valor ||
+            new Date(a.fecha).getTime() -
+              new Date(b.fecha).getTime()
+        )
+        .slice(0, 3)
+    : [];
+
   return (
     <Panel
       className="gm-predict-block"
@@ -228,6 +240,72 @@ function PrevisionManana() {
             height={290}
             unit="€/MWh"
           />
+
+          {horasEconomicas.length === 3 && (
+            <section className="gm-cheap-section">
+              <div className="gm-cheap-heading">
+                <Clock3 size={24} />
+
+                <div>
+                  <h3>¿Cuándo conviene consumir electricidad?</h3>
+                  <p>
+                    Las tres horas con menor precio previsto
+                    por Ridge para el bloque de mañana.
+                  </p>
+                </div>
+              </div>
+
+              <div className="gm-cheap-cards">
+                {horasEconomicas.map((punto, index) => (
+                  <div
+                    className={`gm-cheap-card ${
+                      index === 0 ? "gm-cheap-best" : ""
+                    }`}
+                    key={punto.fecha}
+                  >
+                    <span>
+                      {index === 0
+                        ? "MEJOR HORA"
+                        : `TOP ${index + 1}`}
+                    </span>
+
+                    <strong>
+                      {etiquetaHoraMadrid(punto.fecha)}
+                    </strong>
+
+                    <small>
+                      {numberES(punto.valor)} €/MWh
+                    </small>
+
+                    <em>
+                      {fechaHoraMadrid(punto.fecha)}
+                    </em>
+                  </div>
+                ))}
+              </div>
+
+              <div className="gm-predict-chart-title">
+                Comparación de las 24 horas previstas · €/MWh
+              </div>
+
+              <Chart
+                type="bar"
+                data={datos}
+                height={260}
+                color="#49c8bc"
+                unit="€/MWh"
+              />
+
+              <p className="gm-info-line">
+                Recomendación basada en precios SPOT
+                estimados. Se muestran las horas de España
+                peninsular correspondientes al bloque
+                de 24 horas UTC del modelo.
+                No representa un ahorro garantizado
+                en la factura eléctrica.
+              </p>
+            </section>
+          )}
 
           <p className="gm-info-line">
             Las horas del gráfico están convertidas
